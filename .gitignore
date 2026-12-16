@@ -1,0 +1,43 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Local editor settings
+.vscode/
+
+# Datasets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Compressed datasets
+*.zip
+*.7z
+*.parquet
+
+# Credentials and secrets
+.env
+.env.*
+kaggle.json
+.kaggle/
+access_token
+
+# Temporary Excel files
+~$*.xlsx
